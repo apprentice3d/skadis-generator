@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- A board with staggered slots, and a hook -->
+  <rect x="3" y="3" width="58" height="58" rx="6" fill="#e4d6bd" stroke="#2a2e35" stroke-width="3"/>
+  <g fill="#2a2e35">
+    <rect x="12" y="9" width="5" height="13" rx="2.5"/><rect x="37" y="9" width="5" height="13" rx="2.5"/>
+    <rect x="24.5" y="25.5" width="5" height="13" rx="2.5"/><rect x="49.5" y="25.5" width="5" height="13" rx="2.5"/>
+    <rect x="12" y="42" width="5" height="13" rx="2.5"/><rect x="37" y="42" width="5" height="13" rx="2.5"/>
+  </g>
+  <path d="M27 30 v14 h-10 v-6" fill="none" stroke="#c4530a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
